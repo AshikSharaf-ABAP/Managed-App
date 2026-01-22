@@ -1,0 +1,37 @@
+@Metadata.layer: #CORE
+//@Search.searchable: true
+@UI.headerInfo: { typeName: 'Booking Supplement',
+                  typeNamePlural: 'Booking Supplements',
+                  title: { type: #STANDARD,
+                           label: 'Booking Supplements',
+                           value: 'BookingSupplementId' } }
+annotate view ZC_BOOKSUPPL_ASHIK_M with
+{
+
+  @UI.facet: [{ id: 'BookingSuppl',
+                purpose: #STANDARD,
+                position: 10,
+                label: 'Booking Supplements',
+                type: #IDENTIFICATION_REFERENCE }]
+
+  @UI.hidden: true
+  TravelId;
+  @UI.identification: [{ position : 10 }]
+  @UI.lineItem: [{ position : 10 }]
+  BookingId;
+  @UI.identification: [{ position : 20 }]
+  @UI.lineItem: [{ position : 20 }]
+  BookingSupplementId;
+  @UI.identification: [{ position : 30 }]
+  @UI.lineItem: [{ position : 30 }]
+  SupplementId;
+  @UI.identification: [{ position : 40 }]
+  @UI.lineItem: [{ position : 40 }]
+  Price;
+  @UI.identification: [{ position : 50 }]
+  @UI.lineItem: [{ position : 50 }]
+  CurrencyCode;
+  @UI.identification: [{ position : 60 }]
+  @UI.lineItem: [{ position : 60 }]
+  LastChangedAt;
+}
